@@ -13,6 +13,20 @@
   -moz-osx-font-smoothing: grayscale;
 }
 
+#pill {
+
+  transition: transform 0.2s ease-in-out;
+}
+
+#pill:active {
+  transform: scale(1.1);
+}
+
+#pill img{
+  width: 100px;
+  height: auto
+}
+
 a {
   font-weight: 500;
   color: #646cff;
@@ -24,11 +38,9 @@ a:hover {
 
 body {
   margin: 0;
-  display: flex;
-  place-items: center;
   min-width: 320px;
-  min-height: 100vh;
 }
+
 
 h1 {
   font-size: 3.2em;
@@ -40,6 +52,27 @@ h1 {
   margin: 0 auto;
   padding: 2rem;
   text-align: center;
+}
+
+#game {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+  height: 80vh;
+}
+
+#upgrades > button {
+  width: 200px;
+}
+
+#upgrades{
+  width: 40%;
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
 }
 
 .logo {
@@ -80,6 +113,15 @@ button:hover {
 button:focus,
 button:focus-visible {
   outline: 4px auto -webkit-focus-ring-color;
+}
+
+button.upgrade:active {
+  background-color: #646cff;
+  color: white;
+}
+
+button.upgrade {
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 @media (prefers-color-scheme: light) {
